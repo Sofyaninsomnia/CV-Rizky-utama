@@ -1,0 +1,35 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('data_karyawan', function (Blueprint $table) {
+            $table->id();
+            $table->string('nama');
+            $table->string('ttl');
+            $table->text('alamat');
+            $table->string('jabatan');
+            $table->date('awal_kontrak');
+            $table->date('akhir_kontrak');
+            $table->string('scan_spk');
+            $table->string('foto');
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        //
+    }
+};
